@@ -3,7 +3,7 @@
 
 package:
   name: r-lmoments
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: ccb07c7cf9bc969d0a79c4e4182ab8846619bb51669e335d32170111741d05a4
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
